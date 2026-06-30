@@ -1,0 +1,12 @@
+* {
+  font-family: Arial, Helvetica, sans-serif, serif;
+}
+
+.header_home {
+  background-image: url(../image/banner-bg.jpg);
+  background-size: cover;
+}
+.footer_home {
+  background-image: url(../image/footer-bg.jpg);
+  background-size: cover;
+}
